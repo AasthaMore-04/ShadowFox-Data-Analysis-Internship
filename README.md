@@ -172,9 +172,3 @@ These three projects represent my learning journey throughout the ShadowFox Data
 Starting with spreadsheet-based sales analysis, progressing to employee data analysis and developing an interactive hotel booking dashboard, I gained practical experience in analysing data, creating visualisations and presenting business insights.
 
 This internship helped me strengthen my understanding of data analytics tools and their applications in real-world business scenarios.
-
-⸻
-
-Internship: ShadowFox – Data Analytics Internship
-
-Repository: ShadowFox Data Analytics Projects
